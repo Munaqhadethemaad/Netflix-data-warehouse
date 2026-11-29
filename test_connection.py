@@ -7,7 +7,6 @@ load_dotenv()
 
 print("🔍 Loaded ENV values:")
 print("User:", os.getenv("SNOWFLAKE_USER"))
-print("Password:", os.getenv("SNOWFLAKE_PASSWORD"))
 print("Account:", os.getenv("SNOWFLAKE_ACCOUNT"))
 print("Warehouse:", os.getenv("SNOWFLAKE_WAREHOUSE"))
 print("Database:", os.getenv("SNOWFLAKE_DATABASE"))
