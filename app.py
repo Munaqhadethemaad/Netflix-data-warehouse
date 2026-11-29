@@ -1,16 +1,20 @@
 import streamlit as st
 import pandas as pd
 import snowflake.connector
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Function to get data from Snowflake
 def fetch_data():
     conn = snowflake.connector.connect(
-    user='munaqhad',
-    password='Ethmaad07865525',
-    account='CKUXZUS-QR39133',  # Replace with your full Snowflake account identifier
-    warehouse='COMPUTE_WH',
-    database='NETFLIX_DB',
-    schema='PUBLIC'
+    user=os.environ["SNOWFLAKE_USER"],
+    password=os.environ["SNOWFLAKE_PASSWORD"],
+    account=os.environ["SNOWFLAKE_ACCOUNT"],
+    warehouse=os.environ["SNOWFLAKE_WAREHOUSE"],
+    database=os.environ["SNOWFLAKE_DATABASE"],
+    schema=os.environ["SNOWFLAKE_SCHEMA"],
 )
 
     
